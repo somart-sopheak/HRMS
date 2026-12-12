@@ -6,7 +6,10 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "api:dev": "node server/index.mjs",
+    "api:migrate": "node server/migrate.mjs",
+    "api:test": "node --test server/test/*.test.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^7.0.12",
@@ -23,9 +26,11 @@
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "date-fns": "^4.4.0",
+    "dotenv": "^18.0.10",
     "lucide-react": "^1.89.0",
     "next": "16.5.1",
     "next-themes": "^0.4.6",
+    "pg": "^8.23.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-hook-form": "^7.93.0",
