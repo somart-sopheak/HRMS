@@ -16,7 +16,7 @@ const employees = [
 export default function EmployeesPage() {
   const [query, setQuery] = useState("");
   const [department, setDepartment] = useState("All departments");
-  const filtered = useMemo(() => employees.filter((e) => `${e[1]} ${e[2]} ${e[0]}`.toLowerCase().includes(query.toLowerCase()) && (department === "All departments" || e[2] === department)), [query, department]);
+  const filtered = useMemo(() => employees.filter((e) => `${e[1]} ${e[2]} ${e[0]}`.toLowerCase().includes(query.toLowerCase()) && (department === "All departments" || e[3] === department)), [query, department]);
   return (
     <div className="space-y-5">
       <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between"><div><h1 className="text-2xl font-bold">Employees</h1><p className="mt-1 text-sm text-slate-500">Manage your people and employment records.</p></div><div className="flex gap-2"><Button variant="outline"><Download size={16}/>Export CSV</Button><Button><Plus size={16}/>Add employee</Button></div></div>
